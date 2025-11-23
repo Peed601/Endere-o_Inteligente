@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Endereço Inteligente - AVD2</title>
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 40px;
+    }
+    label {
+      display: block;
+      margin-top: 12px;
+      font-weight: bold;
+    }
+    input {
+      width: 250px;
+      padding: 6px;
+      margin-top: 4px;
+    }
+    .erro {
+      color: red;
+      margin-top: 10px;
+      font-weight: bold;
+    }
+  </style>
+
+</head>
+<body>
+
+  <h1>Formulário - Endereço Inteligente</h1>
+
+  <label for="cep">CEP:</label>
+  <input type="text" id="cep" maxlength="8" placeholder="Digite seu CEP">
+
+  <label for="logradouro">Logradouro:</label>
+  <input type="text" id="logradouro" disabled>
+
+  <label for="bairro">Bairro:</label>
+  <input type="text" id="bairro" disabled>
+
+  <label for="cidade">Cidade:</label>
+  <input type="text" id="cidade" disabled>
+
+  <label for="uf">UF:</label>
+  <input type="text" id="uf" disabled>
+
+  <p id="erro" class="erro"></p>
+
+  <script src="script.js"></script>
+</body>
+</html>
